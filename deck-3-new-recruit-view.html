@@ -204,7 +204,7 @@ section.has-foot { padding:96px 128px 150px; }
 .mix { display:flex; width:100%; height:36px; gap:4px; margin-top:44px; }
 .mix i { display:block; height:36px; }
 .mixrow { display:flex; align-items:baseline; gap:20px; margin-top:22px; font-size:30px; color:#C9D3E3; }
-.mixrow b { font-family:'Space Grotesk', Arial, sans-serif; font-size:40px; color:#F7F5EF; width:190px; }
+.mixrow b { font-family:'Space Grotesk', Arial, sans-serif; font-size:40px; color:#F7F5EF; width:130px; }
 .mixrow span { width:20px; height:20px; flex:none; }
 .goal { background:#0F2340; color:#F7F5EF; border-radius:16px; padding:26px 36px; font-size:32px; line-height:1.35; margin:36px 0 0; }
 .goal b { color:#F2B33D; }
@@ -231,7 +231,7 @@ section.has-foot { padding:96px 128px 150px; }
 <div class="split" style="margin-top:52px; gap:88px;">
 <div style="width:600px; flex:none;" class="rise">
 <p class="hero" style="font-size:150px;">8,789 <span class="unit">MW</span></p>
-<p class="lbl" style="font-size:28px;">Andhra Pradesh’s own power company, since 1999</p>
+<p class="lbl" style="font-size:28px;">Andhra Pradesh’s own power company</p>
 <div class="mix" role="img" aria-label="Capacity mix: thermal 6,610 MW, hydro 1,774 MW, solar 405 MW"><i style="flex:6610; background:#F2B33D;"></i><i style="flex:1774; background:#7FA8D9;"></i><i style="flex:405; background:#F7F5EF;"></i></div>
 <div style="margin-top:30px;">
 <div class="mixrow"><span style="background:#F2B33D;"></span><b>6,610</b>MW thermal</div>
@@ -278,7 +278,7 @@ section.has-foot { padding:96px 128px 150px; }
 <h2 style="font-size:68px;">Where AI can take us next</h2>
 <div style="margin-top:36px;">
 <div class="ai rise d1"><svg viewBox="0 0 64 64" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34h12l7-18 12 34 8-16h17"/></svg><div><h3>Warn before a failure</h3><p class="lbl">Spot a weak boiler tube or bearing before the unit trips</p></div></div>
-<div class="ai rise d2"><svg viewBox="0 0 64 64" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M33 5c3 13 17 18 17 34a18 18 0 0 1-36 0c0-8 5-12 8-18 3 4 4 6 5 9 4-6 6-14 6-25z"/></svg><div><h3>Burn less coal per unit</h3><p class="lbl">Tune combustion live as coal quality and load change</p></div></div>
+<div class="ai rise d2"><svg viewBox="0 0 64 64" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M33 5c3 13 17 18 17 34a18 18 0 0 1-36 0c0-8 5-12 8-18 3 4 4 6 5 9 4-6 6-14 6-25z"/></svg><div><h3>More power from every tonne</h3><p class="lbl">Tune combustion live as the load changes, to save fuel</p></div></div>
 <div class="ai rise d3"><svg viewBox="0 0 64 64" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="18" width="48" height="28" rx="5"/><path d="M60 27v10M31 22l-8 11h11l-7 10"/></svg><div><h3>Time our storage</h3><p class="lbl">Forecast sun, wind and demand to decide when to pump and when to generate</p></div></div>
 <div class="ai rise d4"><svg viewBox="0 0 64 64" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="16" r="8"/><circle cx="52" cy="16" r="8"/><circle cx="12" cy="48" r="8"/><circle cx="52" cy="48" r="8"/><path d="M18 22l8 6M46 22l-8 6M18 42l8-6M46 42l-8-6"/><rect x="25" y="26" width="14" height="12" rx="2"/></svg><div><h3>Keep people out of danger</h3><p class="lbl">Drones and cameras inspect boilers, chimneys and dams</p></div></div>
 </div>
@@ -293,14 +293,14 @@ section.has-foot { padding:96px 128px 150px; }
 <div style="flex:1;"></div>
 <p class="lbl fade d4" style="font-weight:600; font-size:32px; border-top:4px solid #14213D; padding-top:24px; margin:0;">Learn from our seniors. Bring new tools. Keep every home lit.</p>
 </div>
-<div class="foot" style="width:860px;"><p class="note">AI uses shown are proposals, not yet implemented</p><p class="note">3</p></div>
+<div class="foot" style="width:860px;"><p class="note">AI uses shown are our proposed next steps</p><p class="note">3</p></div>
 </section>
 </div>
 <div id="notes"></div>
 <div id="progress"></div>
 <div id="hud">← → or click to move · N speaker notes · F full screen · Ctrl+P save as PDF · <span id="count"></span></div>
 <script>
-const notes = ["[0:00–0:32] Hon’ble Chief Minister, respected dignitaries, seniors and friends: good [morning]. I am [name], and I have just joined APGENCO. This company runs nearly 8,800 megawatts for our State, and all three of its thermal stations hold national honours. Dr NTTPS won the national productivity award 21 years in a row. RTPP was number one in India four times. And this December, our Krishnapatnam station won the National Energy Conservation Award in Delhi.", "[0:32–1:02] We are powering Swarna Andhra today. On 11 March, our thermal stations reached 6,160 megawatts, the highest ever. From April to September, their generation rose 13 percent. And we are preparing for tomorrow: 3,490 megawatts of hydro and storage are under way, led by Polavaram and Upper Sileru. Hon’ble Chief Minister, you have asked for more than half our power from renewables by 2028-29. This storage will help keep that power steady after sunset.", "[1:02–1:30] What comes next is intelligence. AI can warn us before a machine fails. It can help us burn less coal for every unit of power. It can tell us when to store energy and when to release it. And it can send drones, not people, into dangerous places. These steps are still to be taken, and my batch is ready to take them. — [1:30–2:00] MY VIEW: Now, my own view down the line. Twenty years ago, one unit at Dr NTTPS ran 441 days without stopping. I want my batch to beat that record. We will learn from our seniors, bring new tools, and keep every home in Andhra Pradesh lit. And in 2047, when someone asks who powered Swarna Andhra, I want to say: we did. Thank you."];
+const notes = ["[0:00–0:32] Hon’ble Chief Minister, respected dignitaries, seniors and friends: good [morning]. I am [name], and I have just joined APGENCO. This company runs nearly 8,800 megawatts for our State, and all three of its thermal stations hold national honours. Dr NTTPS won the national productivity award 21 years in a row. RTPP was number one in India four times. And this December, our Krishnapatnam station won the National Energy Conservation Award in Delhi.", "[0:32–1:02] We are powering Swarna Andhra today. On 11 March, our thermal stations reached 6,160 megawatts, the highest ever. From April to September, their generation rose 13 percent. And we are preparing for tomorrow: 3,490 megawatts of hydro and storage are under way, led by Polavaram and Upper Sileru. Hon’ble Chief Minister, you have asked for more than half our power from renewables by 2028-29. This storage will help keep that power steady after sunset.", "[1:02–1:30] What comes next is intelligence. AI can warn us before a machine fails. It can help us get more power from every tonne of coal. It can tell us when to store energy and when to release it. And it can send drones, not people, into dangerous places. These steps are still to be taken, and my batch is ready to take them. — [1:30–2:00] MY VIEW: Now, my own view down the line. Twenty years ago, one unit at Dr NTTPS ran 441 days without stopping. I want my batch to beat that record. We will learn from our seniors, bring new tools, and keep every home in Andhra Pradesh lit. And in 2047, when someone asks who powered Swarna Andhra, I want to say: we did. Thank you."];
 const stage = document.getElementById('stage');
 const slides = [...stage.children];
 let i = Math.max(0, Math.min(slides.length - 1, (parseInt(location.hash.replace('#slide-', '')) || 1) - 1));
